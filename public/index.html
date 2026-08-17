@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onixa Studio — Mimari 3D Görselleştirme | Denizli</title>
+<meta name="description" content="Onixa Studio, Denizli'de 2014'ten beri mimari 3D görselleştirme yapıyor. Dış cephe render, iç mekan render, 3D animasyon ve 360° panoramik sanal tur.">
+<link rel="canonical" href="https://onixastudio.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Onixa Studio">
+<meta property="og:title" content="Onixa Studio — Mimari 3D Görselleştirme | Denizli">
+<meta property="og:description" content="Dış cephe render, iç mekan render, 3D animasyon, 360° panoramik sanal tur. Denizli merkezli, tüm Türkiye'ye hizmet.">
+<meta property="og:url" content="https://onixastudio.com/">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d0f12">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d0f12'/><text y='68' x='50' text-anchor='middle' font-size='58' font-family='Georgia,serif' fill='%23c9a227'>O</text></svg>">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Onixa Studio",
+  "alternateName": "Denizli 3D Çizim - Onixa 3D Mimari Tasarım",
+  "url": "https://onixastudio.com/",
+  "description": "Mimari 3D görselleştirme stüdyosu. Dış cephe render, iç mekan render, 3D animasyon, 360° panoramik sanal tur.",
+  "founder": { "@type": "Person", "name": "Erdoğan Matrak" },
+  "foundingDate": "2014-02",
+  "telephone": "+90 531 707 19 91",
+  "email": "onixa3dstudio@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Çamlaraltı Mah. 6005 Sk. No:1 Gül Apt.",
+    "addressLocality": "Merkezefendi",
+    "addressRegion": "Denizli",
+    "postalCode": "20100",
+    "addressCountry": "TR"
+  },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Denizli" },
+    { "@type": "Country", "name": "Türkiye" }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/onixa3dstudio/",
+    "https://www.facebook.com/onixaa"
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dış Cephe Render" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "İç Mekan Render" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D Mimari Animasyon" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "360° Panoramik Sanal Tur" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fuar Standı ve Showroom Görselleştirme" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ürün Modelleme ve Render" } }
+  ]
+}
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --bg: #0d0f12;
+    --bg-soft: #14171c;
+    --line: #24282f;
+    --ink: #f2f4f7;
+    --muted: #98a1ad;
+    --gold: #c9a227;
+  }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100dvh;
+    background:
+      radial-gradient(1100px 600px at 50% -10%, #1b2029 0%, transparent 65%),
+      var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .wrap {
+    flex: 1;
+    width: min(720px, 100% - 2.5rem);
+    margin-inline: auto;
+    padding: clamp(3rem, 10vh, 6rem) 0 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* LOGO: logo.png yuklendiginde .mark gizlenir, img gorunur */
+  .logo img { max-width: 210px; height: auto; display: block; margin: 0 auto 1.75rem; }
+  .mark {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.6rem, 9vw, 4rem);
+    letter-spacing: .16em;
+    margin: 0 0 .35rem;
+    font-weight: 400;
+  }
+  .mark span { color: var(--gold); }
+  .sub {
+    font-size: clamp(.72rem, 2.6vw, .82rem);
+    letter-spacing: .34em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 2.5rem;
+  }
+
+  .badge {
+    display: inline-flex;
+    /* flex kolonu icinde stretch olup tum genisligi kaplamasin */
+    align-self: center;
+    align-items: center;
+    gap: .55rem;
+    border: 1px solid var(--line);
+    background: var(--bg-soft);
+    color: var(--muted);
+    border-radius: 999px;
+    padding: .5rem 1.05rem;
+    font-size: .84rem;
+    margin-bottom: 1.5rem;
+  }
+  .dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--gold);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+
+  h1 {
+    font-size: clamp(1.45rem, 5.2vw, 2.1rem);
+    line-height: 1.3;
+    margin: 0 0 .9rem;
+    font-weight: 600;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: clamp(.97rem, 3vw, 1.05rem);
+    line-height: 1.65;
+    margin: 0 auto 2.25rem;
+    max-width: 46ch;
+  }
+
+  .services {
+    display: flex; flex-wrap: wrap; gap: .5rem;
+    justify-content: center;
+    margin: 0 0 2.75rem;
+    padding: 0; list-style: none;
+  }
+  .services li {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: .42rem .8rem;
+    font-size: .85rem;
+    color: var(--muted);
+  }
+
+  .actions { display: flex; flex-wrap: wrap; gap: .7rem; justify-content: center; margin-bottom: 2.5rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: .5rem;
+    border-radius: 10px;
+    padding: .8rem 1.3rem;
+    font-size: .95rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    background: var(--bg-soft);
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  .btn:hover { border-color: #3a4049; transform: translateY(-1px); }
+  .btn--primary {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #17140a;
+    font-weight: 600;
+  }
+  .btn--primary:hover { border-color: var(--gold); }
+
+  .social { display: flex; gap: 1.4rem; justify-content: center; margin-bottom: 2rem; }
+  .social a { color: var(--muted); text-decoration: none; font-size: .9rem; }
+  .social a:hover { color: var(--gold); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 1.4rem 1.25rem 2rem;
+    text-align: center;
+    color: #6b7482;
+    font-size: .8rem;
+    line-height: 1.7;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dot { animation: none }
+    .btn { transition: none }
+  }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+  <!-- Gercek logo geldiginde asagidaki yorumu ac, .mark + .sub blogunu sil:
+  <div class="logo"><img src="logo.png" alt="Onixa Studio"></div>
+  -->
+  <p class="mark">ONIX<span>A</span></p>
+  <p class="sub">Studio · Denizli</p>
+
+  <span class="badge"><span class="dot"></span> Sitemiz hazırlanıyor</span>
+
+  <h1>Mimari 3D Görselleştirme</h1>
+
+  <p class="lead">
+    2014'ten beri Denizli'de mimarlar, iç mimarlar ve müteahhitlerle çalışıyoruz.
+    Yeni sitemiz üzerinde çalışıyoruz; o zamana kadar bize doğrudan ulaşabilirsiniz.
+  </p>
+
+  <ul class="services">
+    <li>Dış Cephe Render</li>
+    <li>İç Mekan Render</li>
+    <li>3D Animasyon</li>
+    <li>360° Sanal Tur</li>
+    <li>Fuar &amp; Showroom</li>
+    <li>Ürün Render</li>
+  </ul>
+
+  <div class="actions">
+    <a class="btn btn--primary" href="tel:+905317071991">0531 707 19 91</a>
+    <a class="btn" href="https://wa.me/905317071991">WhatsApp</a>
+    <a class="btn" href="mailto:onixa3dstudio@gmail.com">E-posta</a>
+  </div>
+
+  <div class="social">
+    <a href="https://www.instagram.com/onixa3dstudio/" rel="me noopener" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com/onixaa" rel="me noopener" target="_blank">Facebook</a>
+  </div>
+</main>
+
+<footer>
+  <strong style="color:#98a1ad;font-weight:600">Onixa Studio</strong> — Erdoğan Matrak<br>
+  Çamlaraltı Mah. 6005 Sk. No:1, Merkezefendi / Denizli<br>
+  Denizli merkezli, tüm Türkiye'ye hizmet veriyoruz.
+</footer>
+
+</body>
+</html>
